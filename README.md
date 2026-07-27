@@ -1,223 +1,457 @@
-# Hi there 👋, I'm Sandeep Kumar Battini
+<!-- ===================================================== -->
+<!--                 SANDEEP OS v3.0                       -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-### Software Engineer | Backend Engineer | Python Developer | Distributed Systems | AI Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=32&pause=1200&color=00F5FF&center=true&vCenter=true&width=900&lines=Initializing+SandeepOS...;Loading+Distributed+Systems...;Loading+AI+Modules...;Launching+Terminal...;Welcome+to+my+GitHub." />
 
-📍 Hyderabad, India  
-📧 sandeep.battini0@gmail.com
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Connections&color=00bfff&style=for-the-badge" />
+
+<img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&label=Followers"/>
+
+<img src="https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+```bash
+$ ssh github.com/sandeep
 
-I'm a Software Engineer with experience building scalable backend systems, distributed applications, cloud-native services, and AI-powered products.
+Authenticating...
 
-Currently working at **FactSet**, where I build high-performance data processing systems and scalable backend services. Previously worked at **EPAM Systems**, developing enterprise-scale applications serving millions of requests while leading engineering initiatives and mentoring teams.
+████████████████████████████ 100%
 
-I enjoy solving challenging backend problems involving:
+Connection Established.
 
-- High-scale distributed systems
-- Microservices architecture
-- Performance optimization
-- System Design
-- Generative AI applications
-- Cloud infrastructure
-- Backend architecture
+Welcome to SandeepOS v3.0
+
+```
+
+# 👋 whoami
+
+```yaml
+Name:          Sandeep Kumar Battini
+
+Role:          Software Engineer @ FactSet
+
+Location:      Hyderabad, India
+
+Experience:    4+ Years
+
+Specialization:
+  - Backend Engineering
+  - Distributed Systems
+  - Python
+  - High Scale APIs
+  - Generative AI
+
+Current Mission:
+  Building AI products that millions can use.
+```
 
 ---
 
-# 🚀 Featured Project
+# ⚡ system_status
+
+```text
+──────────────────────────────────────────────
+
+Backend Services      ████████████ 100%
+
+Distributed Systems   ███████████  95%
+
+Python                ████████████ 100%
+
+Generative AI         ██████████   90%
+
+System Design         ███████████  95%
+
+Coffee                ██           15%
+
+Sleep                 █            8%
+
+──────────────────────────────────────────────
+```
+
+---
+
+# 🚀 Current Mission
+
+```bash
+$ current
+
+```
 
 ## 🎨 PhotoEditByAI
 
-**AI-powered photo editing platform that transforms photos using advanced Generative AI.**
+> An AI-powered photo editing platform built for creators.
 
-Users simply upload a photo, choose an editing style, and receive a professionally edited image within seconds.
+```
+              Upload Image
+                    │
+                    ▼
+              Next.js Frontend
+                    │
+                    ▼
+             FastAPI Backend
+                    │
+                    ▼
+              Redis Queue
+                    │
+                    ▼
+           Gemini Image AI
+                    │
+                    ▼
+            Edited Image Ready
+```
 
 ### Features
 
-- ✨ AI-powered photo editing
-- 📷 One-click transformations
-- 🔒 Secure image processing
-- 💳 Razorpay payment integration
-- 📱 Mobile-friendly interface
-- ⚡ FastAPI backend
-- 🌐 Next.js frontend
-- 🤖 Google Gemini Image API integration
-- 🗂️ Admin dashboard
-- 📈 Analytics
-- 💰 Refund management
-- 🔐 OTP authentication
-- 🚀 Production-ready architecture
+- ✨ AI Photo Editing
+- ⚡ FastAPI Backend
+- 🤖 Gemini AI
+- 💳 Razorpay Payments
+- 🔐 OTP Authentication
+- 📱 Responsive UI
+- 📈 Analytics Dashboard
+- 🐳 Docker
+- ☁️ VPS Deployment
 
-### Tech Stack
+---
 
-- Next.js
-- FastAPI
+# 🧠 architecture
+
+```mermaid
+flowchart TD
+
+A[Browser]
+
+B[Next.js]
+
+C[FastAPI]
+
+D[Redis]
+
+E[Workers]
+
+F[Gemini AI]
+
+G[Storage]
+
+A --> B
+B --> C
+C --> D
+D --> E
+E --> F
+F --> G
+```
+
+---
+
+# 💼 Experience Timeline
+
+```text
+2018
+│
+├──────────────► B.Tech
+│
+2022
+│
+├──────────────► SDE Intern @ iBridge
+│
+2022
+│
+├──────────────► Software Engineer @ EPAM
+│
+2026
+│
+├──────────────► Software Engineer 3 @ FactSet
+│
+Today
+│
+└──────────────► Building PhotoEditByAI 🚀
+```
+
+---
+
+# ⚙ installed_packages
+
+```text
+✔ Python
+
+✔ FastAPI
+
+✔ Django
+
+✔ Redis
+
+✔ Kafka
+
+✔ Docker
+
+✔ Kubernetes
+
+✔ AWS
+
+✔ Azure
+
+✔ MySQL
+
+✔ PostgreSQL
+
+✔ MongoDB
+
+✔ OpenAI
+
+✔ Gemini
+
+✔ LangChain
+
+✔ Linux
+
+✔ CI/CD
+
+✔ Distributed Systems
+```
+
+---
+
+# 💻 favourite_stack
+
+<table>
+
+<tr>
+
+<td>
+
+### Backend
+
 - Python
-- MySQL
-- Redis
+- FastAPI
+- Django
+- Java
+
+</td>
+
+<td>
+
+### Cloud
+
+- AWS
+- Azure
 - Docker
-- Nginx
-- Gunicorn
-- Google Gemini
-- Razorpay
-- Linux VPS
+- Kubernetes
 
-> Building an affordable AI photo editing platform for everyone.
+</td>
 
----
+</tr>
 
-# 💼 Experience
+<tr>
 
-## Software Engineer 3 — FactSet
-**May 2026 – Present**
+<td>
 
-- Led migration of legacy applications into scalable Python services.
-- Reduced operational costs by **30%**.
-- Improved processing latency by **40%**.
-- Designed ETL pipelines processing **10M+ banking records daily**.
-- Improved pipeline throughput by **35%**.
-- Collaborated across engineering and business teams to deliver enterprise-scale solutions.
+### Database
 
----
+- PostgreSQL
+- Redis
+- MySQL
+- MongoDB
 
-## Software Engineer — EPAM Systems
-**Sept 2022 – Apr 2026**
+</td>
 
-- Optimized REST APIs serving millions of daily requests.
-- Designed Redis multi-level caching architecture.
-- Reduced latency by **30%**.
-- Increased throughput by **20%**.
-- Primary on-call engineer for production systems.
-- Reduced MTTR by **25%**.
-- Led a team of 5 engineers.
-- Conducted architecture discussions and code reviews.
-- Drove AI adoption across development workflows.
+<td>
 
----
+### AI
 
-## SDE Intern — iBridge
-**Apr 2022 – Jul 2022**
-
-- Improved API performance by **30%**.
-- Increased test coverage from **30% → 92%**.
-- Refactored legacy codebase using clean architecture principles.
-
----
-
-# 🛠 Tech Stack
-
-## Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-
----
-
-## Backend
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot)
-
----
-
-## Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-
----
-
-## Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![Postgres](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb)
-
----
-
-## Cloud & DevOps
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-## AI & Modern Technologies
-
-- OpenAI APIs
+- OpenAI
+- Gemini
 - LangChain
 - Prompt Engineering
-- Generative AI
-- LLM Applications
-- RAG
-- AI Agents
+
+</td>
+
+</tr>
+
+</table>
 
 ---
 
-# 🎓 Education
-
-**St. Martin's Engineering College (JNTUH)**
-
-Bachelor of Technology (Computer Science)
-
-CGPA: **7.2**
-
-2018 – 2022
-
----
-
-# 📚 Currently Learning
-
-- Advanced System Design
-- Distributed Systems
-- Event-Driven Architecture
-- AI Agents
-- LLM Infrastructure
-- Kubernetes at Scale
-- High Performance Python
-
----
-
-# 📈 GitHub Stats
+# 📈 GitHub Analytics
 
 <p align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🤝 Let's Connect
+<p align="center">
 
-- 📧 Email: **sandeep.battini0@gmail.com**
-- 💼 LinkedIn: https://linkedin.com/in/YOUR-LINKEDIN
-- 🌐 Portfolio: Coming Soon
-- 🚀 Building: **PhotoEditByAI**
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🐍 Snake Eating Contributions
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+
+</p>
+
+---
+
+# 📚 currently_learning
+
+```python
+class Sandeep:
+
+    learning = [
+
+        "Distributed Systems",
+
+        "Kafka",
+
+        "Kubernetes",
+
+        "Event Driven Architecture",
+
+        "System Design",
+
+        "LLM Infrastructure",
+
+        "AI Agents"
+
+    ]
+
+```
+
+---
+
+# 🏆 achievements
+
+```
+🏅 Software Engineer @ FactSet
+
+🏅 Ex Software Engineer @ EPAM
+
+🏅 Python Backend Engineer
+
+🏅 Distributed Systems Enthusiast
+
+🏅 AI Product Builder
+
+🏅 Building PhotoEditByAI
+```
+
+---
+
+# 📂 featured_project
+
+# 🎨 PhotoEditByAI
+
+```
+STATUS
+
+██████████████████
+
+ONLINE
+
+```
+
+### Tech Stack
+
+```
+Next.js
+
+↓
+
+FastAPI
+
+↓
+
+Redis
+
+↓
+
+Gemini AI
+
+↓
+
+Docker
+
+↓
+
+Linux VPS
+
+↓
+
+Production
+```
+
+---
+
+# 💡 developer_quote
+
+> **"Build systems that scale, write code that lasts, and never stop learning."**
+
+---
+
+# 🌐 connect
+
+```text
+Email
+
+sandeep.battini0@gmail.com
+
+Location
+
+Hyderabad, India
+
+Status
+
+🟢 Available for exciting engineering opportunities.
+```
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+# 👨‍💻 Thanks for visiting!
 
-*"Code. Scale. Learn. Repeat."*
+```bash
+$ exit
+
+Saving session...
+
+Stopping services...
+
+Disconnecting...
+
+Connection closed.
+
+See you in production 🚀
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=120&section=footer"/>
 
 </div>
