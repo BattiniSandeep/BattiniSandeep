@@ -1,457 +1,140 @@
-<!-- ===================================================== -->
-<!--                 SANDEEP OS v3.0                       -->
-<!-- ===================================================== -->
+# Hi 👋, I'm Sandeep Kumar Battini
 
-<div align="center">
+### Software Engineer @ FactSet | Backend Engineer | Python | Distributed Systems | AI
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=32&pause=1200&color=00F5FF&center=true&vCenter=true&width=900&lines=Initializing+SandeepOS...;Loading+Distributed+Systems...;Loading+AI+Modules...;Launching+Terminal...;Welcome+to+my+GitHub." />
+I'm passionate about building scalable backend systems, distributed architectures, and AI-powered applications.
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Connections&color=00bfff&style=for-the-badge" />
-
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&label=Followers"/>
-
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge"/>
-
-</div>
+Currently:
+- 🚀 Software Engineer 3 at **FactSet**
+- 🧠 Building **PhotoEditByAI**
+- 📚 Learning Distributed Systems, Kafka, Kubernetes & AI Agents
+- 💬 Ask me about Python, FastAPI, Redis, System Design and Generative AI
 
 ---
 
-```bash
-$ ssh github.com/sandeep
+## 🚀 About Me
 
-Authenticating...
-
-████████████████████████████ 100%
-
-Connection Established.
-
-Welcome to SandeepOS v3.0
-
-```
-
-# 👋 whoami
-
-```yaml
-Name:          Sandeep Kumar Battini
-
-Role:          Software Engineer @ FactSet
-
-Location:      Hyderabad, India
-
-Experience:    4+ Years
-
-Specialization:
-  - Backend Engineering
-  - Distributed Systems
-  - Python
-  - High Scale APIs
-  - Generative AI
-
-Current Mission:
-  Building AI products that millions can use.
-```
+- 💼 Software Engineer with 4+ years of experience
+- 🐍 Backend Engineer specializing in Python
+- ⚡ Experienced in designing scalable APIs and distributed systems
+- ☁️ Worked with AWS, Azure, Docker and Kubernetes
+- 🤖 Interested in LLMs, Generative AI and AI products
+- 📍 Hyderabad, India
 
 ---
 
-# ⚡ system_status
+## 🛠 Tech Stack
 
-```text
-──────────────────────────────────────────────
+### Languages
+`Python` `Java` `JavaScript` `SQL`
 
-Backend Services      ████████████ 100%
+### Backend
+`FastAPI` `Django` `Spring Boot`
 
-Distributed Systems   ███████████  95%
+### Databases
+`PostgreSQL` `MySQL` `MongoDB` `Redis` `DynamoDB`
 
-Python                ████████████ 100%
+### Cloud & DevOps
+`AWS` `Azure` `Docker` `Kubernetes` `Kafka` `Linux`
 
-Generative AI         ██████████   90%
-
-System Design         ███████████  95%
-
-Coffee                ██           15%
-
-Sleep                 █            8%
-
-──────────────────────────────────────────────
-```
+### AI
+`OpenAI` `Gemini` `LangChain` `Prompt Engineering`
 
 ---
 
-# 🚀 Current Mission
-
-```bash
-$ current
-
-```
+# 🚀 Featured Projects
 
 ## 🎨 PhotoEditByAI
 
-> An AI-powered photo editing platform built for creators.
+An AI-powered photo editing platform that transforms user photos using Generative AI.
 
-```
-              Upload Image
-                    │
-                    ▼
-              Next.js Frontend
-                    │
-                    ▼
-             FastAPI Backend
-                    │
-                    ▼
-              Redis Queue
-                    │
-                    ▼
-           Gemini Image AI
-                    │
-                    ▼
-            Edited Image Ready
-```
+### Highlights
 
-### Features
+- AI-powered image editing
+- FastAPI + Next.js architecture
+- Google Gemini Image API
+- Razorpay payment integration
+- OTP Authentication
+- Docker deployment
+- Admin dashboard
+- Refund workflow
+- Mobile-first design
 
-- ✨ AI Photo Editing
-- ⚡ FastAPI Backend
-- 🤖 Gemini AI
-- 💳 Razorpay Payments
-- 🔐 OTP Authentication
-- 📱 Responsive UI
-- 📈 Analytics Dashboard
-- 🐳 Docker
-- ☁️ VPS Deployment
+**Tech:** FastAPI • Next.js • Python • Redis • MySQL • Docker • Gemini AI
+
+> ⭐ Currently my flagship personal project.
 
 ---
 
-# 🧠 architecture
+## 🎬 CiniTime
 
-```mermaid
-flowchart TD
+A modern movie discovery platform built for exploring trending movies and TV shows.
 
-A[Browser]
+### Highlights
 
-B[Next.js]
+- Browse trending and popular content
+- Powerful search functionality
+- Movie details and ratings
+- Responsive UI
+- Clean and modern design
+- Optimized API integration
 
-C[FastAPI]
-
-D[Redis]
-
-E[Workers]
-
-F[Gemini AI]
-
-G[Storage]
-
-A --> B
-B --> C
-C --> D
-D --> E
-E --> F
-F --> G
-```
+**Tech:** React • JavaScript • REST APIs • CSS
 
 ---
 
-# 💼 Experience Timeline
+## 💼 Experience
+
+### Software Engineer 3 — FactSet
+**May 2026 – Present**
+
+- Migrated legacy applications to scalable Python services.
+- Designed ETL pipelines processing 10M+ banking records daily.
+- Improved throughput and reduced operational costs.
+
+### Software Engineer — EPAM Systems
+**Sept 2022 – Apr 2026**
+
+- Built scalable REST APIs serving millions of requests.
+- Designed Redis-based caching architecture.
+- Led production incident response and engineering initiatives.
+- Mentored engineers and conducted code reviews.
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark&hide_border=true"/>
+</p>
+
+---
+
+## 🎯 Current Focus
 
 ```text
-2018
-│
-├──────────────► B.Tech
-│
-2022
-│
-├──────────────► SDE Intern @ iBridge
-│
-2022
-│
-├──────────────► Software Engineer @ EPAM
-│
-2026
-│
-├──────────────► Software Engineer 3 @ FactSet
-│
-Today
-│
-└──────────────► Building PhotoEditByAI 🚀
-```
-
----
-
-# ⚙ installed_packages
-
-```text
-✔ Python
-
-✔ FastAPI
-
-✔ Django
-
-✔ Redis
-
-✔ Kafka
-
-✔ Docker
-
-✔ Kubernetes
-
-✔ AWS
-
-✔ Azure
-
-✔ MySQL
-
-✔ PostgreSQL
-
-✔ MongoDB
-
-✔ OpenAI
-
-✔ Gemini
-
-✔ LangChain
-
-✔ Linux
-
-✔ CI/CD
-
+✔ Building AI products
 ✔ Distributed Systems
+✔ Backend Engineering
+✔ System Design
+✔ Generative AI
 ```
 
 ---
 
-# 💻 favourite_stack
+## 🤝 Connect With Me
 
-<table>
+📧 **Email:** sandeep.battini0@gmail.com
 
-<tr>
+💼 **LinkedIn:** https://linkedin.com/in/YOUR_LINKEDIN
 
-<td>
-
-### Backend
-
-- Python
-- FastAPI
-- Django
-- Java
-
-</td>
-
-<td>
-
-### Cloud
-
-- AWS
-- Azure
-- Docker
-- Kubernetes
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-
-### Database
-
-- PostgreSQL
-- Redis
-- MySQL
-- MongoDB
-
-</td>
-
-<td>
-
-### AI
-
-- OpenAI
-- Gemini
-- LangChain
-- Prompt Engineering
-
-</td>
-
-</tr>
-
-</table>
+🌐 **Portfolio:** Coming Soon
 
 ---
 
-# 📈 GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🐍 Snake Eating Contributions
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-# 📚 currently_learning
-
-```python
-class Sandeep:
-
-    learning = [
-
-        "Distributed Systems",
-
-        "Kafka",
-
-        "Kubernetes",
-
-        "Event Driven Architecture",
-
-        "System Design",
-
-        "LLM Infrastructure",
-
-        "AI Agents"
-
-    ]
-
-```
-
----
-
-# 🏆 achievements
-
-```
-🏅 Software Engineer @ FactSet
-
-🏅 Ex Software Engineer @ EPAM
-
-🏅 Python Backend Engineer
-
-🏅 Distributed Systems Enthusiast
-
-🏅 AI Product Builder
-
-🏅 Building PhotoEditByAI
-```
-
----
-
-# 📂 featured_project
-
-# 🎨 PhotoEditByAI
-
-```
-STATUS
-
-██████████████████
-
-ONLINE
-
-```
-
-### Tech Stack
-
-```
-Next.js
-
-↓
-
-FastAPI
-
-↓
-
-Redis
-
-↓
-
-Gemini AI
-
-↓
-
-Docker
-
-↓
-
-Linux VPS
-
-↓
-
-Production
-```
-
----
-
-# 💡 developer_quote
-
-> **"Build systems that scale, write code that lasts, and never stop learning."**
-
----
-
-# 🌐 connect
-
-```text
-Email
-
-sandeep.battini0@gmail.com
-
-Location
-
-Hyderabad, India
-
-Status
-
-🟢 Available for exciting engineering opportunities.
-```
-
----
-
-<div align="center">
-
-# 👨‍💻 Thanks for visiting!
-
-```bash
-$ exit
-
-Saving session...
-
-Stopping services...
-
-Disconnecting...
-
-Connection closed.
-
-See you in production 🚀
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=120&section=footer"/>
-
-</div>
+> *"Build systems that scale. Build products that people love."* 🚀
